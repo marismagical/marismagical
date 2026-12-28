@@ -1,16 +1,13 @@
-## Hi there 👋
+welcome to my GITHUB, first time here on the HOLY GitHub..
 
-<!--
-**marismagical/marismagical** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+-[ Darling… if you want to friend me tell me your age first, if you will lie about your age i will immediately unfriend you.. sorry. NO MINORS UNDER 13-16 HERE (Exceptions apply.)]-
 
-Here are some ideas to get you started:
+|I do NOT draw NSFW on my strawpage, don’t be freaky|
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+PRO-Shippers DNI | Toxic Spamton yumeshippers DNI | Minors under 13 (again) DNI!!! | DNI if you harass
+
+If you HARASS/Bully/Make fun of me, your messages and your profile picture are flying right to ponytownhelp@gmail.com (You will get temporarily/permanently banned for breaking rules <3)
+
+If you try to lie about your: age/personality you are getting blocked and unfriended
+
+Taking my jokes seriously? (Getting sad about that i called you silly/etc) get out of here, if you don’t enjoy my jokes.
