@@ -12,4 +12,6 @@ If you try to lie about your: age/personality you are getting blocked and unfrie
 
 Taking my jokes seriously? (Getting sad about that i called you silly/etc) get out of here, if you don’t enjoy my jokes.
 
-HUGE fan of 7miles’s content, they art is amazing and great ;)
+HUGE fan of 7miles’s content, their art is amazing and great ;)
+
+If i HIDE you, do not complain to your friends for me to unhide you. i hid you for a reason
