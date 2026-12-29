@@ -11,3 +11,5 @@ If you HARASS/Bully/Make fun of me, your messages and your profile picture are f
 If you try to lie about your: age/personality you are getting blocked and unfriended
 
 Taking my jokes seriously? (Getting sad about that i called you silly/etc) get out of here, if you don’t enjoy my jokes.
+
+HUGE fan of 7miles’s content, they art is amazing and great ;)
