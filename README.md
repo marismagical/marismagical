@@ -1,6 +1,7 @@
 welcome to my GITHUB, first time here on the HOLY GitHub..
 
 MBTI: ENFP-T I am struggling sometimes because of my ADHD
+
 -[ Darling… if you want to friend me tell me your age first, if you will lie about your age i will immediately unfriend you.. sorry. NO MINORS UNDER 13-16 HERE (Exceptions apply.)]-
 
 |I do NOT draw NSFW on my strawpage, don’t be freaky|
